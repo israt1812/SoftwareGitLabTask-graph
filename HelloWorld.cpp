@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    cout << "Changed to second branch" << endl;
-
+cout << "Changed to first branch and second branch" << endl;
+cout << "Another line from second branch" << endl;
     return 0;
 }
